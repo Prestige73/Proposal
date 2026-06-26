@@ -1,0 +1,567 @@
+/* ===========================
+   GOOGLE FONT STYLES
+=========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:linear-gradient(135deg,#ffd6ec,#ffeef7,#fff8fb);
+
+overflow:hidden;
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+color:#444;
+
+}
+
+/* ===========================
+FLOATING HEARTS
+=========================== */
+
+#hearts{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+overflow:hidden;
+
+pointer-events:none;
+
+z-index:1;
+
+}
+
+.heart{
+
+position:absolute;
+
+bottom:-50px;
+
+font-size:22px;
+
+animation:floatHeart linear infinite;
+
+opacity:.8;
+
+}
+
+@keyframes floatHeart{
+
+0%{
+
+transform:translateY(0) scale(.5);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+/* ===========================
+SCREEN STYLES
+=========================== */
+
+section{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+transition:.8s;
+
+z-index:2;
+
+}
+
+.hidden{
+
+display:none;
+
+}
+
+/* ===========================
+ENVELOPE
+=========================== */
+
+.envelope{
+
+width:330px;
+
+background:rgba(255,255,255,.55);
+
+backdrop-filter:blur(20px);
+
+padding:35px;
+
+border-radius:25px;
+
+text-align:center;
+
+box-shadow:0 20px 50px rgba(255,105,180,.25);
+
+animation:float 3s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+0%{transform:translateY(0);}
+
+50%{transform:translateY(-12px);}
+
+100%{transform:translateY(0);}
+
+}
+
+.seal{
+
+width:90px;
+
+height:90px;
+
+background:#ff4d94;
+
+border-radius:50%;
+
+margin:auto;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:40px;
+
+color:white;
+
+box-shadow:0 0 25px rgba(255,0,120,.45);
+
+animation:pulse 2s infinite;
+
+}
+
+@keyframes pulse{
+
+50%{
+
+transform:scale(1.08);
+
+}
+
+}
+
+.envelope h1{
+
+margin-top:20px;
+
+font-size:28px;
+
+font-family:'Great Vibes',cursive;
+
+color:#ff4d94;
+
+}
+
+.envelope p{
+
+margin:18px 0;
+
+font-size:16px;
+
+}
+
+/* ===========================
+BUTTONS
+=========================== */
+
+button{
+
+padding:15px 35px;
+
+border:none;
+
+border-radius:40px;
+
+background:#ff4d94;
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.3s;
+
+box-shadow:0 12px 25px rgba(255,0,120,.35);
+
+}
+
+button:hover{
+
+transform:scale(1.05);
+
+}
+
+/* ===========================
+LETTER
+=========================== */
+
+.letter{
+
+width:90%;
+
+max-width:420px;
+
+background:white;
+
+padding:35px;
+
+border-radius:25px;
+
+box-shadow:0 15px 40px rgba(255,0,120,.2);
+
+text-align:center;
+
+animation:fadeUp 1s;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+.letter h2{
+
+font-size:45px;
+
+margin-bottom:20px;
+
+}
+
+#typewriter{
+
+font-size:20px;
+
+line-height:1.9;
+
+min-height:250px;
+
+}
+
+/* ===========================
+PROPOSAL
+=========================== */
+
+#proposalScreen h1{
+
+font-family:'Great Vibes',cursive;
+
+font-size:42px;
+
+color:#ff2f7f;
+
+text-align:center;
+
+padding:20px;
+
+width:90%;
+
+}
+
+.buttons{
+
+margin-top:35px;
+
+display:flex;
+
+gap:25px;
+
+}
+
+#yesBtn{
+
+background:#ff4d94;
+
+}
+
+#noBtn{
+
+background:#666;
+
+position:relative;
+
+}
+
+/* ===========================
+POPUP
+=========================== */
+
+#popup{
+
+position:fixed;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.45);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:20;
+
+}
+
+.popupBox{
+
+background:white;
+
+padding:35px;
+
+width:85%;
+
+max-width:350px;
+
+border-radius:25px;
+
+text-align:center;
+
+animation:fadeUp .5s;
+
+}
+
+.popupBox h2{
+
+font-size:45px;
+
+margin-bottom:15px;
+
+}
+
+.popupBox p{
+
+font-size:18px;
+
+line-height:1.8;
+
+margin-bottom:25px;
+
+}
+
+/* ===========================
+YES SCREEN
+=========================== */
+
+.success{
+
+text-align:center;
+
+padding:30px;
+
+animation:fadeUp 1s;
+
+}
+
+.success h1{
+
+font-size:70px;
+
+margin-bottom:15px;
+
+animation:heartbeat 1.2s infinite;
+
+}
+
+.success h2{
+
+font-family:'Great Vibes',cursive;
+
+font-size:42px;
+
+color:#ff2f7f;
+
+margin-bottom:20px;
+
+}
+
+.success p{
+
+font-size:20px;
+
+margin:12px;
+
+line-height:1.8;
+
+}
+
+.success h3{
+
+font-size:55px;
+
+margin:20px;
+
+}
+
+/* ===========================
+HEARTBEAT
+=========================== */
+
+@keyframes heartbeat{
+
+0%{
+
+transform:scale(1);
+
+}
+
+25%{
+
+transform:scale(1.12);
+
+}
+
+50%{
+
+transform:scale(1);
+
+}
+
+75%{
+
+transform:scale(1.12);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+/* ===========================
+CONFETTI
+=========================== */
+
+#confetti{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+z-index:100;
+
+}
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:430px){
+
+.envelope{
+
+width:92%;
+
+}
+
+#proposalScreen h1{
+
+font-size:34px;
+
+}
+
+.success h2{
+
+font-size:34px;
+
+}
+
+button{
+
+padding:13px 28px;
+
+font-size:16px;
+
+}
+
+}
